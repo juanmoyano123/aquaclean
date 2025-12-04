@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqua Clear Pool Service & Supplies | 25+ Years Serving Hickory, NC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:wght@400;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --coral: #E86A47;
+            --teal: #2C5F6F;
+            --deep-teal: #1A3D4A;
+            --cream: #FFF8F0;
+            --sand: #F4E8D8;
+            --warm-orange: #FF8A3D;
+            --sage: #9BB193;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--cream);
+            color: var(--deep-teal);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image:
+                repeating-linear-gradient(
+                    0deg,
+                    transparent,
+                    transparent 2px,
+                    rgba(0,0,0,0.015) 2px,
+                    rgba(0,0,0,0.015) 4px
+                );
+            pointer-events: none;
+            z-index: 1000;
+            opacity: 0.3;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 248, 240, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 100;
+            border-bottom: 2px solid var(--coral);
+            animation: slideDown 0.6s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+            }
+            to {
+                transform: translateY(0);
+            }
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 2rem;
+            letter-spacing: 2px;
+            color: var(--teal);
+            position: relative;
+        }
+
+        .logo span {
+            color: var(--coral);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--teal);
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--coral);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-button {
+            background: var(--coral);
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(232, 106, 71, 0.3);
+        }
+
+        .cta-button:hover {
+            background: var(--warm-orange);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(232, 106, 71, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 90px;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+
+        .floating-shape {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.15;
+            animation: float 20s ease-in-out infinite;
+        }
+
+        .shape-1 {
+            width: 600px;
+            height: 600px;
+            background: var(--coral);
+            top: -200px;
+            right: -100px;
+        }
+
+        .shape-2 {
+            width: 500px;
+            height: 500px;
+            background: var(--teal);
+            bottom: -150px;
+            left: -150px;
+            animation-delay: -10s;
+        }
+
+        .shape-3 {
+            width: 400px;
+            height: 400px;
+            background: var(--sage);
+            top: 50%;
+            left: 50%;
+            animation-delay: -5s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+            }
+            33% {
+                transform: translate(50px, -50px) scale(1.1);
+            }
+            66% {
+                transform: translate(-30px, 30px) scale(0.9);
+            }
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text {
+            animation: fadeInLeft 1s ease-out;
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .hero-eyebrow {
+            display: inline-block;
+            background: var(--teal);
+            color: var(--cream);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+        }
+
+        .hero-title {
+            font-family: 'Crimson Pro', serif;
+            font-size: 5rem;
+            font-weight: 700;
+            line-height: 1.1;
+            color: var(--deep-teal);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title .highlight {
+            color: var(--coral);
+            font-style: italic;
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-subtitle {
+            font-size: 1.35rem;
+            line-height: 1.8;
+            color: var(--teal);
+            margin-bottom: 2.5rem;
+            font-weight: 400;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 1.1rem 3rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--coral);
+            color: white;
+            box-shadow: 0 8px 25px rgba(232, 106, 71, 0.35);
+        }
+
+        .btn-primary:hover {
+            background: var(--warm-orange);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(232, 106, 71, 0.45);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--teal);
+            border: 2px solid var(--teal);
+        }
+
+        .btn-secondary:hover {
+            background: var(--teal);
+            color: white;
+        }
+
+        .hero-visual {
+            position: relative;
+            animation: fadeInRight 1s ease-out 0.3s backwards;
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .info-cards {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .info-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            transform: rotate(-2deg);
+            transition: all 0.4s ease;
+        }
+
+        .info-card:nth-child(2) {
+            transform: rotate(2deg);
+            animation-delay: 0.2s;
+        }
+
+        .info-card:hover {
+            transform: rotate(0deg) translateY(-5px);
+            box-shadow: 0 15px 50px rgba(0,0,0,0.12);
+        }
+
+        .info-card-number {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 3.5rem;
+            color: var(--coral);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-card-label {
+            font-size: 1.1rem;
+            color: var(--teal);
+            font-weight: 600;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 8rem 2rem;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 5rem;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .section-header.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-eyebrow {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1rem;
+            letter-spacing: 3px;
+            color: var(--coral);
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: 'Crimson Pro', serif;
+            font-size: 3.5rem;
+            color: var(--deep-teal);
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .section-description {
+            font-size: 1.2rem;
+            color: var(--teal);
+            line-height: 1.8;
+        }
+
+        .services-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 25px;
+            padding: 3rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .service-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--coral), var(--warm-orange));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+        }
+
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--coral), var(--warm-orange));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            transform: rotate(-5deg);
+            transition: transform 0.4s ease;
+        }
+
+        .service-card:hover .service-icon {
+            transform: rotate(0deg) scale(1.1);
+        }
+
+        .service-title {
+            font-family: 'Crimson Pro', serif;
+            font-size: 1.75rem;
+            color: var(--deep-teal);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .service-description {
+            color: var(--teal);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .service-features li {
+            color: var(--teal);
+            padding-left: 1.8rem;
+            position: relative;
+        }
+
+        .service-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--coral);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        /* Free Services Banner */
+        .free-services {
+            background: linear-gradient(135deg, var(--teal), var(--deep-teal));
+            padding: 5rem 2rem;
+            margin: 6rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .free-services::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 35px,
+                rgba(255,255,255,0.03) 35px,
+                rgba(255,255,255,0.03) 70px
+            );
+        }
+
+        .free-services-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .free-services-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .free-badge {
+            display: inline-block;
+            background: var(--coral);
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+            margin-bottom: 1.5rem;
+            transform: rotate(-2deg);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .free-services h2 {
+            font-family: 'Crimson Pro', serif;
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .free-services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .free-service-item {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255,255,255,0.2);
+            border-radius: 20px;
+            padding: 2.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .free-service-item:hover {
+            background: rgba(255,255,255,0.15);
+            transform: translateY(-5px);
+        }
+
+        .free-service-item h3 {
+            font-family: 'Crimson Pro', serif;
+            font-size: 1.75rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .free-service-item p {
+            color: var(--cream);
+            line-height: 1.8;
+        }
+
+        /* Coverage Section */
+        .coverage {
+            padding: 6rem 2rem;
+            background: var(--sand);
+        }
+
+        .coverage-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .coverage-text h2 {
+            font-family: 'Crimson Pro', serif;
+            font-size: 3.5rem;
+            color: var(--deep-teal);
+            margin-bottom: 2rem;
+            line-height: 1.2;
+        }
+
+        .coverage-locations {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .location-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            font-weight: 600;
+            color: var(--teal);
+            transition: all 0.3s ease;
+        }
+
+        .location-card:hover {
+            background: var(--teal);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .coverage-stats {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 150px;
+            height: 150px;
+            background: var(--coral);
+            opacity: 0.05;
+            border-radius: 50%;
+            transform: translate(50%, -50%);
+        }
+
+        .stat-number {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 4rem;
+            color: var(--coral);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.2rem;
+            color: var(--teal);
+            font-weight: 600;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 8rem 2rem;
+            background: white;
+            position: relative;
+        }
+
+        .contact-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+        }
+
+        .contact-info h2 {
+            font-family: 'Crimson Pro', serif;
+            font-size: 3.5rem;
+            color: var(--deep-teal);
+            margin-bottom: 2rem;
+            line-height: 1.2;
+        }
+
+        .contact-info p {
+            font-size: 1.2rem;
+            color: var(--teal);
+            line-height: 1.8;
+            margin-bottom: 3rem;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--coral), var(--warm-orange));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .contact-item-content h3 {
+            font-size: 1.1rem;
+            color: var(--teal);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .contact-item-content p {
+            font-size: 1.3rem;
+            color: var(--deep-teal);
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .hours-grid {
+            background: var(--sand);
+            padding: 2rem;
+            border-radius: 20px;
+            margin-top: 2rem;
+        }
+
+        .hours-grid h3 {
+            font-family: 'Crimson Pro', serif;
+            font-size: 1.5rem;
+            color: var(--deep-teal);
+            margin-bottom: 1.5rem;
+        }
+
+        .hours-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.8rem 0;
+            border-bottom: 1px solid rgba(44, 95, 111, 0.1);
+        }
+
+        .hours-item:last-child {
+            border-bottom: none;
+        }
+
+        .hours-day {
+            font-weight: 600;
+            color: var(--teal);
+        }
+
+        .hours-time {
+            color: var(--deep-teal);
+        }
+
+        .contact-visual {
+            position: relative;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, var(--teal), var(--deep-teal));
+            padding: 4rem;
+            border-radius: 30px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 400px;
+            height: 400px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+        }
+
+        .contact-card h3 {
+            font-family: 'Crimson Pro', serif;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-features li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-features li::before {
+            content: '✓';
+            width: 30px;
+            height: 30px;
+            background: var(--coral);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-weight: 700;
+        }
+
+        .cta-large {
+            margin-top: 3rem;
+            display: inline-block;
+            background: var(--coral);
+            color: white;
+            padding: 1.5rem 3.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-large:hover {
+            background: var(--warm-orange);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--deep-teal);
+            color: var(--cream);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 2rem;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand p {
+            line-height: 1.8;
+            color: var(--sand);
+        }
+
+        .footer-section h4 {
+            font-family: 'Crimson Pro', serif;
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .footer-links a {
+            color: var(--sand);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--coral);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: var(--sand);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .hero-title {
+                font-size: 4rem;
+            }
+
+            .coverage-content,
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero-title {
+                font-size: 3rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .coverage-locations {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">AQUA <span>CLEAR</span></div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#coverage">Coverage</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="tel:828-994-2818" class="cta-button">Call Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-eyebrow">Serving Hickory, NC Since 1998</span>
+                <h1 class="hero-title">
+                    Your Pool's<br>
+                    <span class="highlight">Best Friend</span><br>
+                    for 25+ Years
+                </h1>
+                <p class="hero-subtitle">
+                    Professional pool service, maintenance, and supplies for Hickory and surrounding areas.
+                    From crystal-clear water to expert repairs, we've got you covered.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">Get Free Estimate</a>
+                    <a href="#services" class="btn-secondary">Our Services</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="info-card-number">25+</div>
+                        <div class="info-card-label">Years of Experience</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-number">FREE</div>
+                        <div class="info-card-label">Water Testing & Estimates</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-header">
+            <div class="section-eyebrow">WHAT WE DO</div>
+            <h2 class="section-title">Complete Pool Care Services</h2>
+            <p class="section-description">
+                From routine maintenance to major repairs, we provide comprehensive pool services
+                tailored to keep your pool pristine all year round.
+            </p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🔧</div>
+                <h3 class="service-title">Pool Maintenance</h3>
+                <p class="service-description">
+                    Comprehensive maintenance services to keep your pool running smoothly and looking beautiful.
+                </p>
+                <ul class="service-features">
+                    <li>Regular cleaning and inspection</li>
+                    <li>Chemical balancing</li>
+                    <li>Equipment check-ups</li>
+                    <li>Seasonal care</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3 class="service-title">Vinyl Liner Replacement</h3>
+                <p class="service-description">
+                    Expert liner installation with a variety of stunning patterns including Arcadia and Arizona designs.
+                </p>
+                <ul class="service-features">
+                    <li>Multiple pattern options</li>
+                    <li>Professional installation</li>
+                    <li>Seasonal service (March - Winter)</li>
+                    <li>Custom measurements</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🧪</div>
+                <h3 class="service-title">Water Testing & Treatment</h3>
+                <p class="service-description">
+                    Advanced computerized water testing to ensure perfect chemistry for safe, crystal-clear water.
+                </p>
+                <ul class="service-features">
+                    <li>FREE computerized testing</li>
+                    <li>Expert chemical advice</li>
+                    <li>Custom treatment plans</li>
+                    <li>Water balance solutions</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🛠️</div>
+                <h3 class="service-title">Equipment Repair</h3>
+                <p class="service-description">
+                    Professional repair and replacement of all pool equipment to keep your system running efficiently.
+                </p>
+                <ul class="service-features">
+                    <li>FREE estimates</li>
+                    <li>Pumps & filters</li>
+                    <li>Heating systems</li>
+                    <li>All pool equipment</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🏪</div>
+                <h3 class="service-title">Pool Supplies</h3>
+                <p class="service-description">
+                    Complete selection of quality pool supplies, chemicals, and equipment for DIY maintenance.
+                </p>
+                <ul class="service-features">
+                    <li>Premium chemicals</li>
+                    <li>Filters & pumps</li>
+                    <li>Cleaning equipment</li>
+                    <li>Accessories & parts</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">💡</div>
+                <h3 class="service-title">Pool Consultations</h3>
+                <p class="service-description">
+                    Expert guidance for new pool owners and educational resources for proper pool care.
+                </p>
+                <ul class="service-features">
+                    <li>New owner consultations</li>
+                    <li>Maintenance education</li>
+                    <li>Chemistry guidance</li>
+                    <li>Problem-solving support</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Services Banner -->
+    <section class="free-services">
+        <div class="free-services-content">
+            <div class="free-services-header">
+                <span class="free-badge">100% FREE</span>
+                <h2>No-Cost Services We Offer</h2>
+            </div>
+
+            <div class="free-services-grid">
+                <div class="free-service-item">
+                    <h3>Computerized Water Testing</h3>
+                    <p>Get precise water analysis with our advanced computerized testing system - completely free.</p>
+                </div>
+                <div class="free-service-item">
+                    <h3>Repair Estimates</h3>
+                    <p>We provide detailed, no-obligation estimates for any pool repair needs.</p>
+                </div>
+                <div class="free-service-item">
+                    <h3>New Owner Consultations</h3>
+                    <p>First-time pool owner? Get expert guidance and education at no charge.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coverage Section -->
+    <section id="coverage" class="coverage">
+        <div class="coverage-content">
+            <div class="coverage-text">
+                <h2>Proudly Serving Hickory & Beyond</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--teal);">
+                    For over 25 years, we've been the trusted pool service provider for communities
+                    throughout Hickory, NC and surrounding areas. Local expertise, reliable service.
+                </p>
+
+                <div class="coverage-locations">
+                    <div class="location-card">Hickory, NC</div>
+                    <div class="location-card">Newton, NC</div>
+                    <div class="location-card">Conover, NC</div>
+                    <div class="location-card">Lenoir, NC</div>
+                </div>
+            </div>
+
+            <div class="coverage-stats">
+                <div class="stat-card">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-label">Years of Excellence</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Cities Served</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Customer Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Let's Talk About Your Pool</h2>
+                <p>
+                    Ready to experience professional pool service? Get in touch with us today
+                    for a free estimate or to schedule your service.
+                </p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-item-content">
+                            <h3>Call Us</h3>
+                            <p>828-994-2818</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-item-content">
+                            <h3>Visit Our Store</h3>
+                            <p>335 1st Ave SE, Hickory, NC 28602</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hours-grid">
+                    <h3>Store Hours</h3>
+                    <div class="hours-item">
+                        <span class="hours-day">Wednesday - Friday</span>
+                        <span class="hours-time">10:00 AM - 5:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span class="hours-day">Saturday</span>
+                        <span class="hours-time">9:00 AM - 1:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span class="hours-day">Sunday - Tuesday</span>
+                        <span class="hours-time">Closed</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-visual">
+                <div class="contact-card">
+                    <h3>Why Choose Aqua Clear?</h3>
+                    <ul class="contact-features">
+                        <li>25+ years of trusted service</li>
+                        <li>Free water testing & estimates</li>
+                        <li>Expert technicians</li>
+                        <li>Complete product selection</li>
+                        <li>Educational approach</li>
+                        <li>Local family business</li>
+                    </ul>
+                    <a href="tel:828-994-2818" class="cta-large">Call (828) 994-2818</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>AQUA CLEAR</h3>
+                <p>
+                    Hickory's trusted pool service and supply company for over 25 years.
+                    Professional care, expert advice, quality products.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Pool Maintenance</a></li>
+                    <li><a href="#services">Liner Replacement</a></li>
+                    <li><a href="#services">Water Testing</a></li>
+                    <li><a href="#services">Equipment Repair</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Coverage</h4>
+                <ul class="footer-links">
+                    <li><a href="#coverage">Hickory, NC</a></li>
+                    <li><a href="#coverage">Newton, NC</a></li>
+                    <li><a href="#coverage">Conover, NC</a></li>
+                    <li><a href="#coverage">Lenoir, NC</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul class="footer-links">
+                    <li><a href="tel:828-994-2818">828-994-2818</a></li>
+                    <li>335 1st Ave SE</li>
+                    <li>Hickory, NC 28602</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Aqua Clear Pool Service & Supplies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 100);
+                }
+            });
+        }, observerOptions);
+
+        // Observe service cards
+        document.querySelectorAll('.service-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Observe section headers
+        document.querySelectorAll('.section-header').forEach(header => {
+            observer.observe(header);
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Parallax effect for floating shapes
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const shapes = document.querySelectorAll('.floating-shape');
+
+            shapes.forEach((shape, index) => {
+                const speed = 0.5 + (index * 0.1);
+                shape.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+    </script>
+</body>
+</html>
